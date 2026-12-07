@@ -3,20 +3,47 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>중국어 단어 시험지 · 무작위 30문항</title>
+<title>중국어 단어·작문 시험지 · 단어 30문항 + 문장 25문항</title>
 <style>
 :root{color-scheme:light;--wine:#783e48;--wine-dark:#592c34;--ink:#24232a;--muted:#726b6c;--line:#e4dcda;--paper:#fffefa;--bg:#f4f0eb}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans CJK KR",sans-serif;line-height:1.5}button,input{font:inherit}button{cursor:pointer;border:1px solid var(--line);border-radius:10px;background:#fff;padding:11px 17px;color:var(--ink);font-weight:700;transition:background .15s,transform .15s}button:hover:enabled{background:#f8f3f0}button:active:enabled{transform:translateY(1px)}button:focus-visible,summary:focus-visible{outline:3px solid #ba8190;outline-offset:3px}button:disabled{opacity:.4;cursor:default}.primary{background:var(--wine);border-color:var(--wine);color:white}.primary:hover:enabled{background:var(--wine-dark)}
 .app{max-width:1120px;margin:0 auto;padding:36px 24px 44px}.top{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:22px}.eyebrow{color:var(--wine);font-size:12px;font-weight:800;letter-spacing:2px;margin:0 0 6px}.top h1{font-size:26px;letter-spacing:-1px;margin:0}.badge{color:var(--wine);background:#eae0df;border-radius:30px;padding:8px 14px;font-size:13px;white-space:nowrap}.toolbar{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-bottom:12px}.toolbar .spacer{flex:1}.hint{color:var(--muted);font-size:13px;margin:0 0 22px}.status{min-height:24px;font-size:13px;color:var(--wine);margin:12px 0 0}.sheet{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:32px 34px;box-shadow:0 10px 32px #4c35350b}.sheet-head{border-bottom:2px solid var(--wine);padding-bottom:18px;margin-bottom:18px}.sheet-title{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.sheet h2{font-size:25px;letter-spacing:-.7px;margin:0}.sheet .tag{font-size:12px;color:var(--wine);font-weight:700;white-space:nowrap}.meta{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:15px;font-size:13px;color:var(--muted)}.meta input{border:0;border-bottom:1px solid #c4b8b7;background:transparent;border-radius:0;color:var(--ink);width:115px;padding:0 4px;outline-offset:3px}.sheet-note{font-size:12px;color:var(--muted);margin:12px 0 0}.empty{min-height:360px;display:grid;place-content:center;text-align:center;color:var(--muted);padding:30px}.empty .symbol{font-family:serif;font-size:60px;color:#cab0b4;line-height:1.3}.empty h3{font-size:18px;color:var(--ink);margin:14px 0 8px}.empty p{font-size:14px;margin:0}.exam{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:26px}.column{min-width:0}.column-head{display:grid;grid-template-columns:28px minmax(0,1fr) minmax(100px,1.1fr);gap:7px;font-size:11px;color:var(--muted);padding:0 0 8px;border-bottom:1px solid var(--line)}.column-head span:last-child{text-align:center}.question{display:grid;grid-template-columns:28px minmax(0,1fr) minmax(100px,1.1fr);gap:7px;align-items:center;min-height:64px;border-bottom:1px solid var(--line);break-inside:avoid}.number{font-size:12px;font-variant-numeric:tabular-nums;color:var(--wine);font-weight:800}.meaning{font-size:13px;word-break:keep-all;overflow-wrap:anywhere;padding:6px 0}.answer-space{height:53px;position:relative;background:linear-gradient(to bottom,transparent calc(100% - 7px),#d5c9c8 calc(100% - 7px),#d5c9c8 calc(100% - 6px),transparent calc(100% - 6px))}.answer-space canvas{width:100%;height:100%;display:block;touch-action:none;cursor:crosshair}.answer{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--wine-dark);font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-size:24px;letter-spacing:2px;pointer-events:none;background:var(--paper)}.answer[hidden]{display:none}.answers-visible canvas{visibility:hidden}.sheet-footer{display:flex;justify-content:space-between;gap:10px;font-size:11px;color:#958688;margin-top:18px}details{margin-top:22px;font-size:13px;color:var(--muted)}summary{cursor:pointer;width:fit-content}details p{margin:10px 0 0}.source-counts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.source-counts span{border:1px solid var(--line);background:#faf7f3;padding:5px 9px;border-radius:6px}[hidden]{display:none!important}
 @media(max-width:760px){.app{padding:24px 14px}.top h1{font-size:22px}.badge{font-size:11px;padding:7px 10px}.sheet{padding:24px 20px}.sheet h2{font-size:22px}.exam{column-gap:16px}.question,.column-head{grid-template-columns:24px minmax(0,1fr) minmax(80px,1.1fr);gap:5px}.meaning{font-size:12px}.toolbar button{padding:10px 13px;font-size:14px}}
 @media(max-width:570px){.top{align-items:flex-start}.badge{margin-top:5px}.toolbar .spacer{display:none}.toolbar{gap:7px}.exam{grid-template-columns:1fr;gap:18px}.question{min-height:70px;grid-template-columns:28px minmax(0,1fr) minmax(130px,1.2fr)}.column-head{grid-template-columns:28px minmax(0,1fr) minmax(130px,1.2fr)}.meaning{font-size:14px}.answer-space{height:61px}.sheet{padding:24px 16px}.sheet-title{align-items:center}.sheet h2{font-size:21px}.sheet-footer{font-size:10px}.empty{min-height:320px}.meta{gap:10px}.meta input{width:90px}}
+.print-only{display:none}
 @page{size:A4 portrait;margin:13mm 12mm}
 @media print{body{background:#fff;color:#000}.no-print{display:none!important}.app{max-width:none;margin:0;padding:0}.sheet{border:0;border-radius:0;box-shadow:none;padding:0;background:#fff}.sheet-head{padding-bottom:4mm;margin-bottom:4mm}.sheet h2{font-size:21pt}.sheet-note{font-size:9pt}.sheet-title .tag{font-size:9pt}.meta{font-size:10pt;margin-top:4mm}.exam{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:6mm;row-gap:0}.question{min-height:12.9mm;grid-template-columns:6mm minmax(0,1fr) minmax(28mm,1.15fr);gap:1.5mm}.column-head{grid-template-columns:6mm minmax(0,1fr) minmax(28mm,1.15fr);gap:1.5mm;font-size:8pt;padding-bottom:2mm}.meaning{font-size:9pt;line-height:1.4;padding:1mm 0}.number{font-size:9pt}.answer-space{height:11mm;background:none;border-bottom:1px solid #c7bdbd;margin-bottom:2mm}.answer{font-size:19pt;background:#fff}.sheet-footer{font-size:8pt;margin-top:4mm}.meta input{width:30mm}.empty{display:none}}
+/* PDF·종이 출력: 쓰기 칸을 유지하고 그 바로 오른쪽에 정답을 별도로 배치한다. */
+@media print{
+  .print-only{display:block}
+  .question,.column-head{grid-template-columns:5mm minmax(0,1fr) 28mm 24mm;gap:1.5mm}
+  .column-head .writing-head{text-align:center}
+  .print-answer{align-self:stretch;display:flex;align-items:center;justify-content:center;border-left:1px solid #d8cece;padding-left:1mm;color:#592c34;font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-size:12pt;line-height:1.4;overflow-wrap:anywhere}
+  .answer{display:none!important}
+  .answers-visible canvas{visibility:visible}
+}
+.sentence-sheet{margin-top:24px}.sentence-head{display:grid;grid-template-columns:28px minmax(150px,.9fr) minmax(200px,1.3fr);gap:12px;color:var(--muted);font-size:12px;padding-bottom:10px;border-bottom:1px solid var(--line)}.sentence-head .writing-head{text-align:center}.sentence-question{display:grid;grid-template-columns:28px minmax(150px,.9fr) minmax(200px,1.3fr);gap:12px;align-items:center;min-height:110px;border-bottom:1px solid var(--line);break-inside:avoid}.sentence-prompt{font-size:14px;word-break:keep-all;overflow-wrap:anywhere;padding:12px 0}.sentence-prompt small{display:block;font-size:11px;font-weight:400;color:var(--muted);margin-top:7px}.sentence-writing{height:96px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 29px,#d5c9c8 29px,#d5c9c8 30px)}.sentence-model{font-size:21px;line-height:1.6;letter-spacing:0;justify-content:flex-start;text-align:left;padding:6px 10px;overflow-wrap:anywhere}.sentence-note{font-size:12px;color:var(--muted);margin:12px 0 0}.section-label{font-size:11px;color:var(--wine);font-weight:800;letter-spacing:1px;margin:0 0 5px}.sentence-print-answer{display:none}.sentence-edition{white-space:nowrap}
+@media(max-width:760px){.sentence-head,.sentence-question{grid-template-columns:24px minmax(100px,.9fr) minmax(150px,1.3fr);gap:8px}.sentence-prompt{font-size:13px}.sentence-model{font-size:19px}.top{flex-wrap:wrap}}
+@media(max-width:570px){.sentence-head{display:none}.sentence-question{grid-template-columns:26px minmax(0,1fr);gap:0 9px;padding:13px 0}.sentence-question .number{align-self:start;padding-top:3px}.sentence-prompt{padding:0 0 9px;font-size:14px}.sentence-writing{grid-column:2;width:100%;height:110px}.sentence-model{font-size:21px}.sentence-prompt small{margin-top:4px}}
+@media print{
+  .sentence-sheet{break-before:page;margin-top:0}
+  .sentence-head,.sentence-question{grid-template-columns:6mm 40mm 78mm minmax(0,1fr);gap:1.5mm}
+  .sentence-head{display:grid;padding-bottom:2mm;font-size:8pt}
+  .sentence-question{display:grid;min-height:21mm;padding:0}
+  .sentence-question .number{align-self:center;padding:0}
+  .sentence-prompt{font-size:9pt;line-height:1.45;padding:1mm 0}
+  .sentence-prompt small{display:none}
+  .sentence-writing{grid-column:auto;height:18mm;width:auto;margin-bottom:1mm;border-bottom:1px solid #c7bdbd;background:none}
+  .sentence-question .sentence-print-answer{display:flex;align-self:stretch;align-items:center;justify-content:flex-start;font-size:10.5pt;line-height:1.55;letter-spacing:0;padding:1mm 0 1mm 2mm;word-break:break-all}
+  .sentence-note{font-size:8.5pt}
+  .sentence-sheet .sheet-head{margin-bottom:3mm}
+  .sentence-sheet .sheet-footer{margin-top:3mm}
+}
 </style>
 </head>
 <body>
 <main class="app">
-  <header class="top no-print"><div><p class="eyebrow">CHINESE VOCABULARY</p><h1>나만의 중국어 단어 시험</h1></div><span class="badge" id="word-count"></span></header>
+  <header class="top no-print"><div><p class="eyebrow">CHINESE VOCABULARY &amp; WRITING</p><h1>중국어 단어·작문 연습</h1></div><span class="badge" id="word-count"></span></header>
   <div class="toolbar no-print" aria-label="시험지 도구">
     <button type="button" class="primary" id="generate">문제제작</button>
     <button type="button" id="toggle" disabled aria-pressed="false">정답표기</button>
@@ -24,19 +51,53 @@
     <button type="button" id="clear-ink" disabled>필기 지우기</button>
     <button type="button" id="print" disabled>인쇄 / PDF 저장</button>
   </div>
-  <p class="hint no-print">문제제작을 누르면 새로운 30문항이 나옵니다. 빈칸에 펜·마우스로 쓰거나 인쇄해서 풀어 보세요.</p>
+  <p class="hint no-print">문제제작을 누르면 단어 30문항과 문장 25문항(기존 10 + 교재 예문 5 + 새 응용 10)이 새로 나옵니다. 한국어를 보고 중국어로 쓰세요. 빈칸에 펜·마우스로 쓰거나 인쇄해서 풀 수 있습니다.</p>
   <section class="sheet" id="sheet" aria-label="중국어 단어 시험지">
     <div class="sheet-head">
-      <div class="sheet-title"><h2>중국어 단어 시험지</h2><span class="tag" id="sheet-tag">한국어 → 중국어 한자</span></div>
-      <div class="meta"><label>이름 <input aria-label="이름" autocomplete="off"></label><label>날짜 <input aria-label="날짜" autocomplete="off"></label><span>점수 _____ / 30</span></div>
-      <p class="sheet-note" id="sheet-note">한국어 뜻에 맞는 중국어 한자(간체자)를 쓰세요.</p>
+      <div class="sheet-title"><h2>중국어 단어 시험지</h2><span class="tag no-print" id="sheet-tag">한국어 → 중국어 한자</span><span class="tag print-only">한국어 뜻 · 쓰기 · 정답</span></div>
+      <div class="meta"><label>이름 <input aria-label="이름" autocomplete="off"></label><label>날짜 <input aria-label="날짜" autocomplete="off"></label><span>단어 _____ / 30 · 문장 _____ / 25</span></div>
+      <p class="sheet-note no-print" id="sheet-note">한국어 뜻에 맞는 중국어 한자(간체자)를 쓰세요.</p>
+      <p class="sheet-note print-only">한국어 뜻에 맞는 중국어 한자(간체자)를 빈칸에 쓰고, 바로 오른쪽 정답란에서 확인하세요.</p>
     </div>
-    <div class="empty" id="empty"><div class="symbol" aria-hidden="true">学</div><h3>오늘의 30단어를 만나 보세요</h3><p>위의 <strong>문제제작</strong> 버튼으로 시작하세요.</p></div>
+    <div class="empty" id="empty"><div class="symbol" aria-hidden="true">学</div><h3>단어 30개 + 문장 25개</h3><p>위의 <strong>문제제작</strong> 버튼으로 시작하세요.</p></div>
     <div class="exam" id="exam" hidden></div>
-    <div class="sheet-footer"><span>교재 단어색인 191–195쪽</span><span id="edition">무작위 30문항 · 중복 없음</span></div>
+    <div class="sheet-footer"><span>교재 단어색인 + 사진 표현 + 6~10단원 영상</span><span id="edition">무작위 30문항 · 중복 없음</span></div>
+  </section>
+  <section class="sheet sentence-sheet" id="sentence-sheet" aria-label="중국어 문장 쓰기 시험지" hidden>
+    <div class="sheet-head">
+      <p class="section-label">PART 2 · SENTENCE WRITING</p>
+      <div class="sheet-title"><h2>기존 문장 연습</h2><span class="tag">01–10 · 10문항</span></div>
+      <p class="sentence-note">한국어 문장을 중국어 한자로 쓰세요. 모범답안 외에도 뜻과 문법이 맞는 표현이 가능합니다.</p>
+      <p class="sentence-note print-only">오른쪽 모범답안란을 가리고 먼저 써 본 뒤 비교해 보세요.</p>
+    </div>
+    <div class="sentence-head"><span>번호</span><span>한국어 문장</span><span class="writing-head">중국어 쓰기</span><span class="print-only">모범답안</span></div>
+    <div id="sentence-exam"></div>
+    <div class="sheet-footer"><span>날짜·숫자·요일·시각·금액·계절 + 기본 작문</span><span class="sentence-edition" id="sentence-edition"></span></div>
+  </section>
+  <section class="sheet sentence-sheet" id="textbook-sheet" aria-label="교재 예문 그대로 시험지" hidden>
+    <div class="sheet-head">
+      <p class="section-label">PART 3 · TEXTBOOK</p>
+      <div class="sheet-title"><h2>교재 예문 그대로</h2><span class="tag">11–15 · 5문항</span></div>
+      <p class="sentence-note">영상에서 확인한 교재의 중국어 예문을 그대로 사용합니다. 한국어를 보고 교재 문장으로 써 보세요.</p>
+      <p class="sentence-note print-only">쓰기 칸 바로 오른쪽에 모범답안이 있습니다.</p>
+    </div>
+    <div class="sentence-head"><span>번호</span><span>한국어 문장</span><span class="writing-head">중국어 쓰기</span><span class="print-only">모범답안</span></div>
+    <div id="textbook-exam"></div>
+    <div class="sheet-footer"><span>6~10단원 · 단원별 원문 1문항</span><span class="sentence-edition" id="textbook-edition"></span></div>
+  </section>
+  <section class="sheet sentence-sheet" id="applied-sheet" aria-label="새로운 응용 문장 시험지" hidden>
+    <div class="sheet-head">
+      <p class="section-label">PART 4 · NEW APPLICATION</p>
+      <div class="sheet-title"><h2>새로운 응용 문장</h2><span class="tag">16–25 · 10문항</span></div>
+      <p class="sentence-note">교재의 단어·문법을 새 상황에 조합한 문장입니다. 뜻과 문법이 맞는 다른 답안도 가능합니다.</p>
+      <p class="sentence-note print-only">쓰기 칸 바로 오른쪽에 모범답안이 있습니다.</p>
+    </div>
+    <div class="sentence-head"><span>번호</span><span>한국어 문장</span><span class="writing-head">중국어 쓰기</span><span class="print-only">모범답안</span></div>
+    <div id="applied-exam"></div>
+    <div class="sheet-footer"><span>6~10단원 · 단원별 새 문장 2문항</span><span class="sentence-edition" id="applied-edition"></span></div>
   </section>
   <p class="status no-print" id="status" role="status" aria-live="polite"></p>
-  <details class="no-print"><summary>출제 범위 · 사용 안내</summary><p>첨부한 다섯 쪽의 단어를 모두 사용합니다. 사진에는 한국어 뜻이 없어 기본 뜻을 붙였으며, 양사·조사에는 용도를 함께 적었습니다. 같은 시험 안에서는 단어가 중복되지 않으며, 새 시험에서는 이전 단어가 다시 나올 수 있습니다.</p><div class="source-counts" id="source-counts"></div><p>정답표기는 현재 문제의 한자만 보여 줍니다. 정답숨기기를 누르면 작성한 필기가 다시 보입니다. 문제제작은 문제와 필기를 새로 만듭니다. 인쇄할 때도 현재 정답 표시 상태가 적용됩니다.</p><p>파일을 내려받아 웹 브라우저에서 열면 인터넷 연결 없이 사용할 수 있습니다. 필기는 이 화면을 열어 둔 동안만 유지됩니다.</p></details>
+  <details class="no-print"><summary>출제 범위 · 사용 안내</summary><p id="scope-summary"></p><div class="source-counts" id="source-counts"></div><p id="sentence-summary"></p><p>숫자 표의 생략 구간인 50·60·70·80도 같은 규칙으로 보충했습니다. 일요일의 여러 표현과 구어체·정식 화폐 단위는 구분해서 연습할 수 있도록 한국어 뜻에 힌트를 붙였습니다.</p><p>정답표기는 단어의 한자 정답과 작문의 모범답안을 함께 보여 줍니다. 정답숨기기를 누르면 작성한 필기가 다시 보입니다. 문제제작은 모든 문제와 필기를 새로 만듭니다. 인쇄·PDF 저장 시에는 화면의 정답 표시 상태와 관계없이 쓰기 칸 바로 오른쪽에 별도의 정답란이 표시됩니다.</p><p>작문 정답은 모범답안입니다. 시간명사의 위치, 요일 표현, 시각의 반·15분·몇 분 전 표현, 화폐 단위 생략 등에는 다른 올바른 표현도 가능합니다.</p><p>파일을 내려받아 웹 브라우저에서 열면 인터넷 연결 없이 사용할 수 있습니다. 필기는 이 화면을 열어 둔 동안만 유지됩니다.</p></details>
   <noscript>이 시험지는 자바스크립트를 허용한 웹 브라우저에서 사용할 수 있습니다.</noscript>
 </main>
 <script>
@@ -70,7 +131,6 @@ const SOURCE = [
 次|번, 차례 (횟수 단위)
 词典|사전
 答应|승낙하다, 응하다
-打算|계획하다, ~할 생각이다
 大|크다
 大学生|대학생
 带|가지고 가다; 데리고 가다
@@ -143,7 +203,6 @@ const SOURCE = [
 今年|올해
 今天|오늘
 就|곧, 바로; ~하자마자
-觉得|~라고 느끼다, 생각하다
 决定|결정하다
 咖啡|커피
 咖啡厅|커피숍, 카페
@@ -317,18 +376,595 @@ const SOURCE = [
 坐|앉다; 타다 (교통수단에)
 做|하다, 만들다`}
 ];
-const WORDS = SOURCE.flatMap(({page,text})=>text.trim().split('\n').map(line=>{const [hanzi,meaning]=line.split('|');return {hanzi,meaning,page};}));
+// 추가 사진 6장의 표·예시. 기존 단어와 한자가 같은 항목은 다시 등록하지 않는다.
+const EXTRA_SOURCE = [
+{label:'날짜·연도·인사',text:`前天|그저께
+昨天|어제
+后天|모레
+前年|재작년
+去年|작년
+明年|내년
+后年|내후년
+您好|안녕하세요(높임말)
+拜拜|바이바이, 잘 가요`},
+{label:'숫자',text:`零|영, 공(숫자 0)
+三|삼(숫자 3)
+四|사(숫자 4)
+六|육(숫자 6)
+七|칠(숫자 7)
+八|팔(숫자 8)
+九|구(숫자 9)
+十一|십일(11)
+十二|십이(12)
+十三|십삼(13)
+十四|십사(14)
+十五|십오(15)
+十六|십육(16)
+十七|십칠(17)
+十八|십팔(18)
+十九|십구(19)
+二十|이십(20)
+三十|삼십(30)
+四十|사십(40)
+五十|오십(50)
+六十|육십(60)
+七十|칠십(70)
+八十|팔십(80)
+九十|구십(90)
+一百|백(100, 앞의 ‘일’ 포함)
+一千|천(1,000, 앞의 ‘일’ 포함)
+一万|만(10,000, 앞의 ‘일’ 포함)
+一亿|억(100,000,000, 앞의 ‘일’ 포함)
+一兆|조(1,000,000,000,000, 앞의 ‘일’ 포함)
+一百一十八|백십팔(118)
+一百零八|백팔(108)
+一千零八|천팔(1,008)`},
+{label:'요일',text:`星期日|일요일(싱치·르 표현)
+星期一|월요일(싱치 표현)
+星期二|화요일(싱치 표현)
+星期三|수요일(싱치 표현)
+星期四|목요일(싱치 표현)
+星期五|금요일(싱치 표현)
+星期六|토요일(싱치 표현)
+周日|일요일(저우 표현)
+周一|월요일(저우 표현)
+周二|화요일(저우 표현)
+周三|수요일(저우 표현)
+周四|목요일(저우 표현)
+周五|금요일(저우 표현)
+周六|토요일(저우 표현)`},
+{label:'시각',text:`分|분(시간 단위); 펀(0.01위안)
+整|정각
+刻|15분(시각 단위)
+差|~분 전, ~분 모자라다(시각 표현)`},
+{label:'화폐',text:`元|위안(정식 화폐 단위)
+毛|마오(0.1위안, 구어체)
+角|자오(0.1위안, 정식 화폐 단위)
+人民币|인민폐, 중국 화폐`},
+{label:'계절·날씨',text:`春天|봄
+夏天|여름
+秋天|가을
+冬天|겨울
+暖和|따뜻하다
+凉快|시원하다
+冷|춥다, 차갑다`}
+];
+const EXCLUDED_TERMS = ['觉得','打算'];
+const isAllowedText = text=>!EXCLUDED_TERMS.some(term=>String(text).includes(term));
+const VIDEO_SOURCE = [
+  {
+    "unit": 6,
+    "video": "8854.mp4",
+    "text": "家|집, 가정; 곳(가게·기업 등을 세는 단위)\n全家福|가족사진\n五|오(숫자 5)\n口|명(식구·가족 수를 세는 단위); 입\n啊|아! ~구나!(감탄·어기 조사)\n谁|누구\n哥哥|형, 오빠\n大学生|대학생\n已经|이미, 벌써\n工作|일하다; 일\n了|완료 또는 상황의 변화·새로운 상태를 나타내는 조사\n妹妹|여동생\n多|많다; 얼마나(정도를 물음)\n大|크다; 나이가 많다\n今年|올해\n十|십(10)\n二|이(숫자 2)\n岁|살(나이를 세는 단위)\n真|정말, 참으로\n可爱|귀엽다\n老师|선생님\n学生|학생\n你们|너희, 당신들\n您|당신(높임말)\n位|분(사람을 높여 세는 단위)\n茉莉花茶|재스민차\n中国茶|중국 차\n汉语书|중국어 책\n多大|몇 살, 나이가 얼마나 되다\n多大年纪|연세가 어떻게 되다(나이를 높여 물음)\n高|높다; 키가 크다"
+  },
+  {
+    "unit": 7,
+    "video": "8855.mp4",
+    "text": "生日|생일\n几|몇(주로 작은 수를 물음)\n月|월, 달\n号|일(날짜 단위); 번호\n星期|요일; 주, 주일\n星期天|일요일(싱치·톈 표현)\n对|맞다, 정확하다\n晚饭|저녁밥, 저녁 식사\n吧|~하자, ~해라(제안·권유의 조사)\n没（有）|없다, 가지고 있지 않다; ~하지 않았다\n问题|문제, 질문\n点|시(시각 단위); 점\n半|반, 절반; 30분(시각 표현)\n可以|~해도 된다; ~할 수 있다\n那天|그날\n正好|마침, 공교롭게도; 딱 알맞게\n请|청하다, 부탁하다; ~하세요\n去|가다\n答应|대답하다, 승낙하다\n日|일(날짜 단위, 정식 표현)\n没问题|문제없다, 괜찮다\n吃饭|밥을 먹다\n见面|만나다, 얼굴을 마주하다\n放假|방학하다, 휴가가 되다\n开学|개학하다\n起床|일어나다, 기상하다\n睡觉|잠자다\n回家|집에 돌아가다\n玩儿|놀다\n学|배우다\n英语|영어"
+  },
+  {
+    "unit": 8,
+    "video": "8856.mp4",
+    "text": "今天|오늘\n时间|시간\n事儿|일, 용무\n一起|같이, 함께\n国家图书馆|국가도서관\n在|~에 있다(존재); ~에서(동작 장소)\n哪儿|어디, 어느 곳\n魏公村|웨이궁춘(베이징 지명)\n附近|부근, 근처\n怎么|어떻게, 어째서\n坐|타다(자동차·지하철 등); 앉다\n地铁|지하철\n线|선, 노선\n现在|지금, 현재\n就|바로, 즉시, 곧; ~하면 곧\n出发|출발하다, 떠나다\n站|역, 정류장; 서다\n下|내리다(교통수단에서); 아래\n车|차, 차량\n行|좋다, 괜찮다, 가능하다\n女朋友|여자 친구, 여자 애인\n请问|실례지만, 말씀 좀 묻겠습니다\n那儿|그곳, 저곳\n这儿|이곳, 여기\n包|가방; 싸다, 포장하다\n做|하다, 만들다\n飞机|비행기\n公交车|시내버스\n火车|기차\n骑|타다(자전거·말 등에)\n自行车|자전거\n开车|운전하다\n开始|시작하다; 시작\n杯|잔(음료를 세는 단위)\n下车|차에서 내리다\n地铁站|지하철역\n就行|~하면 된다, ~이면 충분하다\n旁边儿|옆, 곁\n学习|공부하다, 학습하다\n写|쓰다(글씨를)\n字|글자, 문자\n读|읽다\n用|사용하다, 쓰다; ~으로(수단) \n水|물"
+  },
+  {
+    "unit": 9,
+    "video": "8857.mp4",
+    "text": "欢迎|환영하다, 즐겁게 맞이하다\n光临|방문하시다(손님에게 쓰는 높임말)\n要|원하다, 필요하다; ~하려고 하다, ~해야 한다\n两|둘, 두(양사 앞에서 쓰는 수사)\n杯|잔(음료를 세는 단위)\n美式咖啡|아메리카노\n咖啡|커피\n块|위안(구어체 화폐 단위); 덩어리\n巧克力|초콜릿\n蛋糕|케이크\n加|더하다, 추가하다\n糖|설탕, 시럽, 사탕\n这儿|여기, 이곳\n还是|아니면(선택 의문문); 여전히; ~하는 편이 더 좋다(권유)\n带|가지고 다니다, 휴대하다; 데리고 가다\n带走|가지고 가다, 가져가다\n一共|모두 합해서, 총\n多少|얼마, 몇(수량을 물음)\n钱|돈\n给|주다; ~에게\n百|백(100, 한 글자)\n所以|그래서, 그러므로\n家|집, 가정; 곳(가게·기업 등을 세는 단위)\n咖啡厅|카페, 커피숍\n本|권(책을 세는 단위)\n卖|팔다\n班|반, 학급\n因为|왜냐하면, ~때문에\n忙|바쁘다\n件|벌, 건(옷·일 등을 세는 단위)\n小说|소설\n弟弟|남동생\n公园|공원\n礼物|선물\n这个|이것, 이거\n那个|그것, 저것\n哪个|어느 것\n巧克力蛋糕|초콜릿 케이크"
+  },
+  {
+    "unit": 10,
+    "video": "8858.mp4",
+    "text": "天气|날씨\n热|덥다, 뜨겁다\n度|도(온도 등의 단위)\n听|듣다\n说|말하다\n天气预报|일기예보\n最|제일, 가장\n高|높다; 키가 크다\n气温|기온\n逛|돌아다니다, 구경하다\n街|거리, 길거리\n太|너무, 매우\n咱们|우리(듣는 사람을 포함)\n还是|아니면(선택 의문문); 여전히; ~하는 편이 더 좋다(권유)\n看|보다(눈으로)\n电影|영화\n最近|최근, 요즘\n清楚|분명하다; 똑똑히 알다, 이해하다\n用|사용하다, 쓰다; ~으로(수단)\n手机|휴대전화\n查|찾다, 찾아보다, 검색하다\n一|일(숫자 1); 동사 사이에서 한 번·잠깐의 뜻을 나타냄\n快|빠르다; 어서, 서둘러\n考试|시험; 시험을 보다\n漂亮|예쁘다, 아름답다\n累|피곤하다\n休息|쉬다, 휴식하다\n晚|늦다\n慢|느리다\n出去|나가다\n散步|산책하다\n介绍|소개하다\n难|어렵다\n衣服|옷\n问|묻다, 질문하다\n词典|사전\n生词|새 단어, 모르는 단어\n尝|맛보다\n听说|듣자 하니, ~라고 들었다\n最高|가장 높다, 최고\n逛街|거리를 돌아다니다, 쇼핑하다\n下雨|비가 오다\n下雪|눈이 오다\n看一看|잠깐 보다(한 번을 사이에 넣는 중첩형)\n看看|잠깐 보다(두 번 반복하는 중첩형)\n说一说|좀 말하다(한 번을 사이에 넣는 중첩형)\n说说|좀 말하다(두 번 반복하는 중첩형)\n查一查|좀 찾아보다(한 번을 사이에 넣는 중첩형)\n走走|좀 걷다(중첩형)\n介绍介绍|좀 소개하다(중첩형)\n休息休息|좀 쉬다(중첩형)\n散散步|좀 산책하다(중첩형)\n逛逛街|좀 거리를 돌아다니다(중첩형)"
+  }
+];
+const BASE_WORDS = SOURCE.flatMap(({page,text})=>text.trim().split('\n').map(line=>{const [hanzi,meaning]=line.split('|');return {hanzi,meaning,page};}));
+const existingWords = new Set(BASE_WORDS.map(word=>word.hanzi));
+const EXTRA_WORDS = EXTRA_SOURCE.flatMap(({label,text})=>text.trim().split('\n').map(line=>{const [hanzi,meaning]=line.split('|');return {hanzi,meaning,source:label};})).filter(word=>{if(existingWords.has(word.hanzi))return false;existingWords.add(word.hanzi);return true;});
+const videoEntries = VIDEO_SOURCE.flatMap(({unit,video,text})=>text.trim().split('\n').map(line=>{const [hanzi,meaning]=line.split('|');return {hanzi,meaning:meaning.trim(),source:`영상 ${unit}단원`,unit,video};})).filter(word=>isAllowedText(word.hanzi));
+const videoByHanzi = new Map(videoEntries.map(word=>[word.hanzi,word]));
+const LEGACY_WORDS = BASE_WORDS.concat(EXTRA_WORDS).filter(word=>isAllowedText(word.hanzi));
+const legacyWordSet = new Set(LEGACY_WORDS.map(word=>word.hanzi));
+const VIDEO_WORDS = [...videoByHanzi.values()].filter(word=>!legacyWordSet.has(word.hanzi));
+const WORDS = LEGACY_WORDS.map(word=>videoByHanzi.has(word.hanzi)?{...word,meaning:videoByHanzi.get(word.hanzi).meaning}:word).concat(VIDEO_WORDS);
+const updatedMeaningCount = LEGACY_WORDS.filter(word=>videoByHanzi.has(word.hanzi)&&word.meaning!==videoByHanzi.get(word.hanzi).meaning).length;
+// 기존의 기본 작문 문제 40개도 유지한다.
+const BASE_SENTENCE_GROUPS = [
+  {topic:'국적·신분',items:[
+    ['나는 한국인입니다.','我是韩国人。'],
+    ['그녀는 중국인입니다.','她是中国人。'],
+    ['그는 미국인입니다.','他是美国人。'],
+    ['나는 대학생입니다.','我是大学生。']
+  ]},
+  {topic:'시간 표현',items:[
+    ['나는 내일 시험을 봅니다.','我明天考试。'],
+    ['나는 일요일에 쉽니다.','我星期天休息。'],
+    ['나는 올해 중국어를 공부합니다.','我今年学习汉语。'],
+    ['나는 지금 매우 바쁩니다.','我现在很忙。']
+  ]},
+  {topic:'의문문',items:[
+    ['당신의 이름은 무엇입니까?','你叫什么名字？'],
+    ['당신은 한국인입니까?','你是韩国人吗？'],
+    ['지금 몇 시입니까?','现在几点？'],
+    ['당신의 생일은 몇 월 며칠입니까?','你的生日是几月几号？']
+  ]},
+  {topic:'가족·수량',items:[
+    ['우리 집은 식구가 다섯 명입니다.','我家有五口人。'],
+    ['나는 남동생이 한 명 있습니다.','我有一个弟弟。'],
+    ['나는 사전 한 권을 가지고 있습니다.','我有一本词典。'],
+    ['그녀는 여동생이 한 명 있습니다.','她有一个妹妹。']
+  ]},
+  {topic:'음식·음료',items:[
+    ['나는 커피 마시는 것을 좋아합니다.','我喜欢喝咖啡。'],
+    ['이 차는 아주 맛있습니다.','这杯茶很好喝。'],
+    ['볶음밥은 아주 맛있습니다.','炒饭很好吃。'],
+    ['나는 볶음면을 먹지 않습니다.','我不吃炒面。']
+  ]},
+  {topic:'이동',items:[
+    ['나는 지하철을 타고 학교에 갑니다.','我坐地铁去学校。'],
+    ['남동생은 자전거를 타고 학교에 갑니다.','弟弟骑自行车去学校。'],
+    ['우리는 내일 도서관에 갑니다.','我们明天去图书馆。'],
+    ['나는 일요일에 집에 돌아갑니다.','我星期天回家。']
+  ]},
+  {topic:'장소와 행동',items:[
+    ['그녀는 카페에서 커피를 마십니다.','她在咖啡厅喝咖啡。'],
+    ['형은 집에서 소설을 읽습니다.','哥哥在家读小说。'],
+    ['그들은 공원에서 산책합니다.','他们在公园散步。'],
+    ['우리는 학교에서 중국어를 공부합니다.','我们在学校学习汉语。']
+  ]},
+  {topic:'날씨·상태',items:[
+    ['오늘 날씨는 매우 덥습니다.','今天天气很热。'],
+    ['내일 기온은 영하 5도입니다.','明天气温零下五度。'],
+    ['나는 매우 피곤해서 쉬고 싶습니다.','我很累，想休息。'],
+    ['그녀는 매우 기쁩니다.','她很高兴。']
+  ]},
+  {topic:'희망·계획·허락',items:[
+    ['나는 선물을 사고 싶습니다.','我想买礼物。'],
+    ['당신은 여기에서 쉬어도 됩니다.','你可以在这儿休息。'],
+    ['나는 중국에 가서 중국어를 공부하고 싶습니다.','我想去中国学习汉语。']
+  ]},
+  {topic:'문장 확장',items:[
+    ['나는 오늘 매우 바빠서 내일 갑니다.','因为我今天很忙，所以我明天去。'],
+    ['오늘 우리 함께 공원에 갑시다.','今天我们一起去公园吧。'],
+    ['나는 이미 저녁밥을 먹었습니다.','我已经吃晚饭了。'],
+  ]}
+];
+// 새 사진을 반영한 8개 유형에서 각 1문항, 기본 유형에서 2문항을 더해 총 10문항.
+const PHOTO_SENTENCE_GROUPS = [
+  {topic:'날짜·연도',items:[
+    ['너는 모레 오니?','后天你来吗？'],
+    ['너는 내년에 한국에 오니?','明年你来韩国吗？'],
+    ['너는 어제 학교에 갔니?','你昨天去学校了吗？'],
+    ['나는 그저께 영화를 봤습니다.','我前天看了电影。'],
+    ['그는 작년에 중국에 갔습니다.','他去年去了中国。'],
+    ['우리는 재작년에 베이징에 갔습니다.','我们前年去了北京。'],
+  ]},
+  {topic:'숫자·수량',items:[
+    ['나는 책 108권을 가지고 있습니다.','我有一百零八本书。'],
+    ['그 사전은 118위안입니다.','那本词典一百一十八块。'],
+    ['이 책은 1,008위안입니다.','这本书一千零八块。'],
+    ['우리 집은 식구가 여섯 명입니다.','我家有六口人。'],
+    ['나는 사전 세 권을 가지고 있습니다.','我有三本词典。'],
+    ['그는 올해 열아홉 살입니다.','他今年十九岁。']
+  ]},
+  {topic:'요일 표현',items:[
+    ['오늘은 수요일입니다.','今天是星期三。'],
+    ['내일은 금요일입니까?','明天是星期五吗？'],
+    ['내 생일은 일요일입니다.','我的生日是星期日。'],
+    ['나는 월요일에 학교에 갑니다.','我周一去学校。'],
+    ['우리는 토요일에 함께 공원에 갑니다.','我们星期六一起去公园。'],
+    ['언니는 목요일에 시험을 봅니다.','姐姐周四考试。']
+  ]},
+  {topic:'시각·분',items:[
+    ['지금은 1시 정각입니다.','现在一点整。'],
+    ['지금은 2시 2분입니다.','现在两点零二分。'],
+    ['나는 오후 1시 5분에 학교에 갑니다.','我下午一点零五分去学校。'],
+    ['나는 오후 2시 10분에 집에 돌아갑니다.','我下午两点十分回家。'],
+    ['우리는 1시 12분에 출발합니다.','我们一点十二分出发。'],
+    ['너는 몇 시에 일어나니?','你几点起床？']
+  ]},
+  {topic:'시각·반·15분·몇 분 전',items:[
+    ['지금은 1시 15분입니다. (15분 단위 사용)','现在一点一刻。'],
+    ['지금은 2시 30분입니다. (반 사용)','现在两点半。'],
+    ['지금은 2시 15분 전입니다. (15분 단위 사용)','现在差一刻两点。'],
+    ['지금은 3시 8분 전입니다.','现在差八分三点。'],
+    ['지금은 2시 10분 전입니다.','现在差十分两点。'],
+    ['지금은 2시 15분입니다. (15분 단위 사용)','现在两点一刻。'],
+    ['지금은 1시 30분입니다. (반 사용)','现在一点半。']
+  ]},
+  {topic:'금액·화폐 단위',items:[
+    ['이 커피는 68.35위안입니다. (구어체 단위)','这杯咖啡六十八块三毛五分。'],
+    ['이 책은 8.70위안입니다. (구어체, 마지막 단위 생략)','这本书八块七。'],
+    ['그 사전은 10.36위안입니다. (구어체, 마지막 단위 생략)','那本词典十块三毛六。'],
+    ['이 케이크는 9.07위안입니다. (구어체 단위)','这个蛋糕九块零七分。'],
+    ['이 차는 3.50위안입니다. (정식 화폐 단위)','这杯茶三元五角。'],
+    ['나는 인민폐 100위안을 가지고 있습니다.','我有一百元人民币。']
+  ]},
+  {topic:'계절·날씨',items:[
+    ['봄은 따뜻합니다.','春天很暖和。'],
+    ['여름은 덥습니다.','夏天很热。'],
+    ['가을은 시원합니다.','秋天很凉快。'],
+    ['겨울은 춥습니다.','冬天很冷。'],
+    ['나는 봄을 좋아합니다.','我喜欢春天。'],
+    ['나는 겨울을 좋아하지 않습니다.','我不喜欢冬天。'],
+    ['오늘 날씨는 매우 시원합니다.','今天天气很凉快。']
+  ]},
+  {topic:'날짜·시간·날씨 종합',items:[
+    ['일기예보에서 내일 매우 춥다고 합니다.','听天气预报说，明天很冷。'],
+    ['내일은 매우 추우니 우리 집에서 공부합시다.','明天很冷，我们在家学习吧。'],
+    ['내 생일은 6월 15일입니다.','我的生日是六月十五号。'],
+    ['나는 금요일 오후 2시 30분에 도서관에 갑니다.','我星期五下午两点半去图书馆。'],
+    ['나는 내년에 중국에 가서 중국어를 공부합니다.','我明年去中国学习汉语。'],
+    ['이 커피는 얼마입니까?','这杯咖啡多少钱？']
+  ]}
+];
+const TEXTBOOK_GROUPS = [
+  {
+    "unit": 6,
+    "video": "8854.mp4",
+    "frame": 11,
+    "items": [
+      [
+        "그 사람 아버지는 선생님이야.",
+        "他爸爸是老师。",
+        100
+      ],
+      [
+        "나는 이미 휴대전화를 샀다.",
+        "我已经买手机了。",
+        100
+      ],
+      [
+        "네 형 정말 크다.",
+        "你哥哥真高。",
+        101
+      ],
+      [
+        "오늘의 날씨가 정말 좋아.",
+        "今天的天气真好。",
+        101
+      ],
+      [
+        "너희 학교의 학생이 정말 많아.",
+        "你们学校的学生真多。",
+        101
+      ]
+    ]
+  },
+  {
+    "unit": 7,
+    "video": "8855.mp4",
+    "frame": 12,
+    "items": [
+      [
+        "내 생일은 7월 12일이다.",
+        "我的生日是七月十二号。",
+        113
+      ],
+      [
+        "아빠의 생신은 3월 7일이다.",
+        "爸爸的生日是三月七号。",
+        113
+      ],
+      [
+        "나는 영화 보러 영화관에 간다.",
+        "我去电影院看电影。",
+        114
+      ],
+      [
+        "너 책 보러 학교 와.",
+        "你来学校看书吧。",
+        114
+      ],
+      [
+        "지금 열 시 오 분이야.",
+        "现在十点零五分。",
+        115
+      ]
+    ]
+  },
+  {
+    "unit": 8,
+    "video": "8856.mp4",
+    "frame": 11,
+    "items": [
+      [
+        "나는 여자 친구 집에서 밥을 먹는다.",
+        "我在女朋友家吃饭。",
+        127
+      ],
+      [
+        "엄마는 은행에서 일하신다.",
+        "妈妈在银行工作。",
+        127
+      ],
+      [
+        "내 중국어 책 어디 있어?",
+        "我的汉语书在哪儿？",
+        127
+      ],
+      [
+        "지금 바로 시작할게.",
+        "现在就开始。",
+        129
+      ],
+      [
+        "커피 한 잔이면 돼.",
+        "一杯咖啡就行。",
+        129
+      ]
+    ]
+  },
+  {
+    "unit": 9,
+    "video": "8857.mp4",
+    "frame": 9,
+    "items": [
+      [
+        "저는 커피 세 잔을 원해요.",
+        "我要三杯咖啡。",
+        141
+      ],
+      [
+        "엄마는 휴대전화를 사려 한다.",
+        "妈妈要买手机。",
+        141
+      ],
+      [
+        "나한테 네 휴대전화 줘 봐.",
+        "你给我你的手机吧。",
+        143
+      ],
+      [
+        "엄마가 그 사람에게 책 한 권을 주었다.",
+        "妈妈给了他一本书。",
+        143
+      ],
+      [
+        "너희 반에는 학생이 몇 명 있어?",
+        "你们班有多少个学生？",
+        142
+      ]
+    ]
+  },
+  {
+    "unit": 10,
+    "video": "8858.mp4",
+    "frame": 9,
+    "items": [
+      [
+        "날씨가 너무 추우니까 집에서 쉬는 게 좋겠다.",
+        "天气太冷了，还是在家休息吧。",
+        156
+      ],
+      [
+        "시간이 늦었으니, 집으로 돌아가는 게 좋겠다.",
+        "太晚了，还是回家吧。",
+        156
+      ],
+      [
+        "저건 너무 비싸니까 이걸 사는 게 좋아.",
+        "那个太贵了，还是买这个吧。",
+        156
+      ],
+      [
+        "버스는 너무 느리니까 지하철을 타는 게 좋겠다.",
+        "坐公交车太慢了，还是坐地铁吧。",
+        156
+      ],
+      [
+        "이건 제가 쓴 책이에요. 당신이 좀 봐 주세요.",
+        "这是我写的书，你看看。",
+        157
+      ]
+    ]
+  }
+];
+const APPLIED_GROUPS = [
+  {
+    "unit": 6,
+    "topic": "가족·나이·이미 한 일",
+    "items": [
+      [
+        "내 여동생은 올해 열여덟 살이며, 이미 대학생입니다.",
+        "我妹妹今年十八岁，已经是大学生了。"
+      ],
+      [
+        "내 언니는 선생님이 아니라 대학생입니다.",
+        "我姐姐不是老师，是大学生。"
+      ],
+      [
+        "우리 집은 여섯 식구이며, 여동생이 가장 어립니다.",
+        "我们家有六口人，妹妹最小。"
+      ],
+      [
+        "형은 이미 베이징에 갔고 내일은 집에 없습니다.",
+        "哥哥已经去了北京，明天不在家。"
+      ],
+      [
+        "너희 반의 학생은 정말 많습니다.",
+        "你们班的学生真多。"
+      ],
+      [
+        "엄마는 이미 중국어 책 두 권을 샀습니다.",
+        "妈妈已经买了两本汉语书。"
+      ]
+    ]
+  },
+  {
+    "unit": 7,
+    "topic": "날짜·요일·시각·목적",
+    "items": [
+      [
+        "내 생일은 9월 18일이며, 그날은 목요일입니다.",
+        "我的生日是九月十八号，那天是星期四。"
+      ],
+      [
+        "우리는 토요일 오후 3시 반에 도서관에 갑니다.",
+        "我们星期六下午三点半去图书馆。"
+      ],
+      [
+        "아빠는 내일 6시 15분에 일어납니다. (15분 단위 사용)",
+        "爸爸明天六点一刻起床。"
+      ],
+      [
+        "너는 일요일 몇 시에 우리 집에 저녁밥을 먹으러 오니?",
+        "你星期天几点来我家吃晚饭？"
+      ],
+      [
+        "나는 7월 10일에 방학하고 8월 25일에 개학합니다.",
+        "我七月十号放假，八月二十五号开学。"
+      ],
+      [
+        "나는 오늘 오후 5시 45분에 친구를 만납니다.",
+        "我今天下午五点四十五分见朋友。"
+      ]
+    ]
+  },
+  {
+    "unit": 8,
+    "topic": "위치·교통·바로·이면 된다",
+    "items": [
+      [
+        "지하철역이 우리 집 옆에 있으니, 지하철을 타고 학교에 가면 됩니다.",
+        "地铁站在我家旁边儿，坐地铁去学校就行。"
+      ],
+      [
+        "내 사전은 언니한테 있고 나한테는 없습니다.",
+        "我的词典在姐姐那儿，不在我这儿。"
+      ],
+      [
+        "너희는 영화관에 어떻게 가니? 지하철을 타니, 아니면 자전거를 타니?",
+        "你们怎么去电影院，是坐地铁还是骑自行车？"
+      ],
+      [
+        "우리는 지금 바로 출발해서 국가도서관에 책을 보러 갑니다.",
+        "我们现在就出发，去国家图书馆看书。"
+      ],
+      [
+        "이 중국어 책은 엄마한테 있습니다.",
+        "这本汉语书在妈妈那儿。"
+      ],
+      [
+        "우리 집은 학교 근처에 있고 아빠는 학교에서 일하십니다.",
+        "我家在学校附近，爸爸在学校工作。"
+      ]
+    ]
+  },
+  {
+    "unit": 9,
+    "topic": "주문·금액·선택·수여",
+    "items": [
+      [
+        "차 두 잔과 초콜릿 케이크 한 조각을 주세요. 모두 얼마입니까?",
+        "我要两杯茶和一块巧克力蛋糕，一共多少钱？"
+      ],
+      [
+        "이 사전은 22.50위안이고, 저는 당신에게 30위안을 드립니다.",
+        "这本词典二十二块五毛，我给你三十块。"
+      ],
+      [
+        "엄마는 여동생에게 옷 한 벌과 책 두 권을 주셨습니다.",
+        "妈妈给了妹妹一件衣服和两本书。"
+      ],
+      [
+        "너는 여기에서 커피를 마실 거니, 아니면 가지고 갈 거니?",
+        "你要在这儿喝咖啡，还是带走？"
+      ],
+      [
+        "다섯 명이 있으므로 아메리카노 다섯 잔을 원합니다.",
+        "因为有五个人，所以我要五杯美式咖啡。"
+      ],
+      [
+        "이 커피는 8.60위안이고, 저 차는 4.05위안입니다.",
+        "这杯咖啡八块六毛，那杯茶四块零五分。"
+      ]
+    ]
+  },
+  {
+    "unit": 10,
+    "topic": "날씨·전언·권유·동사 중첩",
+    "items": [
+      [
+        "내일 최고 기온은 32도이니, 우리 도서관에 가는 게 좋겠습니다.",
+        "明天最高气温三十二度，咱们还是去图书馆吧。"
+      ],
+      [
+        "너는 휴대전화로 토요일 날씨를 좀 찾아봐.",
+        "你用手机查一查星期六的天气吧。"
+      ],
+      [
+        "오늘은 비가 오니 지하철을 타고 학교에 가는 게 좋겠습니다.",
+        "今天下雨，还是坐地铁去学校吧。"
+      ],
+      [
+        "이 책은 너무 어려우니, 저 소설을 읽는 게 좋겠습니다.",
+        "这本书太难了，还是看那本小说吧。"
+      ],
+      [
+        "네 여동생은 거리 구경을 매우 좋아한다고 들었습니다. 일요일에 우리 함께 갑시다.",
+        "听说你妹妹很喜欢逛街，星期天我们一起去吧。"
+      ],
+      [
+        "겨울은 너무 추우므로 엄마는 옷 세 벌을 사려고 합니다.",
+        "冬天太冷了，妈妈要买三件衣服。"
+      ]
+    ]
+  }
+];
+const safeGroups = groups=>groups.map(group=>({...group,items:group.items.filter(item=>isAllowedText(item[1]))})).filter(group=>group.items.length);
+const SAFE_BASIC_GROUPS = safeGroups(BASE_SENTENCE_GROUPS);
+const SAFE_PHOTO_GROUPS = safeGroups(PHOTO_SENTENCE_GROUPS);
+const SAFE_TEXTBOOK_GROUPS = safeGroups(TEXTBOOK_GROUPS);
+const SAFE_APPLIED_GROUPS = safeGroups(APPLIED_GROUPS);
+const SENTENCE_GROUPS = SAFE_PHOTO_GROUPS.concat(SAFE_BASIC_GROUPS);
 const $=id=>document.getElementById(id);
 const exam=$('exam');
-let selected=[], answersVisible=false, generation=0;
-$('word-count').textContent=`전체 ${WORDS.length}단어 · 매회 30문항`;
+let selected=[], selectedSentences=[], selectedTextbook=[], selectedApplied=[], answersVisible=false, generation=0;
+$('word-count').textContent=`전체 ${WORDS.length}단어 · 단어 30 + 문장 25`;
 SOURCE.forEach(({page,text})=>{const span=document.createElement('span');span.textContent=`${page}쪽 · ${text.trim().split('\n').length}단어`;$('source-counts').append(span);});
+EXTRA_SOURCE.forEach(({label})=>{const span=document.createElement('span');span.textContent=`추가 ${label} · ${EXTRA_WORDS.filter(word=>word.source===label).length}개`;$('source-counts').append(span);});
+VIDEO_SOURCE.forEach(({unit})=>{const span=document.createElement('span');span.textContent=`영상 ${unit}단원 신규 · ${VIDEO_WORDS.filter(word=>word.unit===unit).length}개`;$('source-counts').append(span);});
+$('scope-summary').textContent=`기존 단어·사진 표현에서 제외 어휘 2개를 뺀 ${LEGACY_WORDS.length}개에 영상 5개의 새 단어·표현 ${VIDEO_WORDS.length}개를 더해 총 ${WORDS.length}개에서 출제합니다. 영상에 나온 기존 단어 ${updatedMeaningCount}개의 뜻·용법도 보완했습니다. 觉得(juéde)와 打算(dǎsuàn)은 단어 및 모든 문장시험에서 제외합니다.`;
+$('sentence-summary').textContent=`기존 문장 연습 10문항은 유지합니다. 여기에 6~10단원 교재 원문 ${SAFE_TEXTBOOK_GROUPS.reduce((n,g)=>n+g.items.length,0)}개 중 단원별 1개씩 뽑는 교재 예문 5문항과, 새로 만든 응용 문장 ${SAFE_APPLIED_GROUPS.reduce((n,g)=>n+g.items.length,0)}개 중 단원별 2개씩 뽑는 응용 10문항을 추가해 총 25문항을 출제합니다.`;
 // Fisher–Yates: 중복 추출 없이 모든 단어를 같은 확률로 섞는다.
-function sample(){const pool=WORDS.slice();for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]];}return pool.slice(0,30);}
+function shuffled(items){const pool=items.slice();for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]];}return pool;}
+function sample(){return shuffled(WORDS).slice(0,30);}
+function sampleSentences(excludedAnswers=new Set()){
+  const groups=SAFE_PHOTO_GROUPS.map((group,index)=>({group,groupIndex:index})).concat(shuffled(SAFE_BASIC_GROUPS.map((group,index)=>({group,groupIndex:SAFE_PHOTO_GROUPS.length+index}))).slice(0,2));
+  return shuffled(groups.map(({group,groupIndex})=>{const available=group.items.map((item,index)=>({item,index})).filter(({item})=>!excludedAnswers.has(item[1]));if(!available.length)throw new Error('출제 가능한 문장을 확인해 주세요.');const {item:[korean,answer],index}=available[Math.floor(Math.random()*available.length)];return {id:`basic:${groupIndex}:${index}`,topic:group.topic,korean,answer};}));
+}
+function sampleTextbook(){return shuffled(SAFE_TEXTBOOK_GROUPS.map(group=>{const index=Math.floor(Math.random()*group.items.length),[korean,answer,page]=group.items[index];return {id:`textbook:${group.unit}:${index}`,topic:`교재 원문 · ${group.unit}단원 ${page}쪽`,korean,answer,unit:group.unit,page,kind:'textbook'};}));}
+function sampleApplied(){return shuffled(SAFE_APPLIED_GROUPS.flatMap(group=>shuffled(group.items.map(([korean,answer],index)=>({id:`applied:${group.unit}:${index}`,topic:`새 응용 · ${group.unit}단원 · ${group.topic}`,korean,answer,unit:group.unit,kind:'applied'}))).slice(0,2)));}
+const SENTENCE_AREAS = ['sentence-exam','textbook-exam','applied-exam'];
+const SENTENCE_SHEETS = ['sentence-sheet','textbook-sheet','applied-sheet'];
+function allCanvases(){return [...exam.querySelectorAll('canvas'),...SENTENCE_AREAS.flatMap(id=>[...$(id).querySelectorAll('canvas')])];}
+function allAnswerElements(){return [...exam.querySelectorAll('.answer'),...SENTENCE_AREAS.flatMap(id=>[...$(id).querySelectorAll('.answer')])];}
 function setAnswers(visible){
   answersVisible=visible;
   $('sheet').classList.toggle('answers-visible',visible);
-  exam.querySelectorAll('.answer').forEach(el=>{el.hidden=!visible;});
+  SENTENCE_SHEETS.forEach(id=>$(id).classList.toggle('answers-visible',visible));
+  allAnswerElements().forEach(el=>{el.hidden=!visible;});
   $('toggle').textContent=visible?'정답숨기기':'정답표기';
   $('toggle').setAttribute('aria-pressed',String(visible));
   $('clear-ink').disabled=!selected.length||visible;
@@ -349,14 +985,30 @@ function setupInk(canvas){
   canvas.clearInk=()=>{strokes=[];active=null;pointer=null;paint();};
   canvas.disposeInk=()=>observer.disconnect();resize();
 }
+function renderSentences(containerId,items,startNumber){
+  items.forEach((item,index)=>{
+    const row=document.createElement('div');row.className='sentence-question';row.dataset.id=item.id;
+    const number=document.createElement('span');number.className='number';number.textContent=String(startNumber+index).padStart(2,'0');
+    const prompt=document.createElement('div');prompt.className='sentence-prompt';
+    const sentence=document.createElement('span');sentence.className='sentence-korean';sentence.textContent=item.korean;
+    const topic=document.createElement('small');topic.textContent=item.topic;prompt.append(sentence,topic);
+    const space=document.createElement('div');space.className='answer-space sentence-writing';
+    const canvas=document.createElement('canvas');canvas.setAttribute('aria-label',`문장 ${startNumber+index}번 수기 답안 칸`);
+    const model=document.createElement('span');model.className='answer sentence-model';model.lang='zh-CN';model.textContent=item.answer;model.hidden=true;
+    const printAnswer=document.createElement('span');printAnswer.className='print-only print-answer sentence-print-answer';printAnswer.lang='zh-CN';printAnswer.textContent=item.answer;
+    space.append(canvas,model);row.append(number,prompt,space,printAnswer);$(containerId).append(row);
+  });
+}
 function generate(){
-  selected=sample();generation++;
-  exam.querySelectorAll('canvas').forEach(c=>c.disposeInk?.());exam.replaceChildren();
+  selected=sample();selectedTextbook=sampleTextbook();selectedApplied=sampleApplied();
+  selectedSentences=sampleSentences(new Set([...selectedTextbook,...selectedApplied].map(item=>item.answer)));generation++;
+  allCanvases().forEach(c=>c.disposeInk?.());exam.replaceChildren();SENTENCE_AREAS.forEach(id=>$(id).replaceChildren());
   $('empty').hidden=true;exam.hidden=false;
   for(let col=0;col<2;col++){
     const column=document.createElement('div');column.className='column';
     const head=document.createElement('div');head.className='column-head';
-    ['번호','한국어 뜻','중국어 한자'].forEach(text=>{const span=document.createElement('span');span.textContent=text;head.append(span);});column.append(head);
+    ['번호','한국어 뜻','중국어 한자'].forEach((text,index)=>{const span=document.createElement('span');span.textContent=text;if(index===2)span.className='writing-head';head.append(span);});
+    const keyHead=document.createElement('span');keyHead.className='print-only';keyHead.textContent='정답';head.append(keyHead);column.append(head);
     selected.slice(col*15,col*15+15).forEach((word,index)=>{
       const number=col*15+index+1,row=document.createElement('div');row.className='question';row.dataset.number=number;
       const num=document.createElement('span');num.className='number';num.textContent=String(number).padStart(2,'0');
@@ -364,17 +1016,22 @@ function generate(){
       const space=document.createElement('div');space.className='answer-space';
       const canvas=document.createElement('canvas');canvas.setAttribute('aria-label',`${number}번 수기 답안 칸`);
       const answer=document.createElement('span');answer.className='answer';answer.lang='zh-CN';answer.textContent=word.hanzi;answer.hidden=true;
-      space.append(canvas,answer);row.append(num,meaning,space);column.append(row);
+      const printAnswer=document.createElement('span');printAnswer.className='print-only print-answer';printAnswer.lang='zh-CN';printAnswer.textContent=word.hanzi;
+      space.append(canvas,answer);row.append(num,meaning,space,printAnswer);column.append(row);
     });exam.append(column);
   }
-  exam.querySelectorAll('canvas').forEach(setupInk);
+  renderSentences('sentence-exam',selectedSentences,1);
+  renderSentences('textbook-exam',selectedTextbook,11);
+  renderSentences('applied-exam',selectedApplied,16);
+  SENTENCE_SHEETS.forEach(id=>$(id).hidden=false);allCanvases().forEach(setupInk);
   $('toggle').disabled=false;$('print').disabled=false;setAnswers(false);
   $('edition').textContent=`제${generation}회 · 30문항 · 중복 없음`;
-  $('status').textContent=`제${generation}회 시험지 30문항을 만들었습니다. 정답은 숨겨져 있습니다.`;
+  $('sentence-edition').textContent=`제${generation}회 · 기존 10문항`;$('textbook-edition').textContent=`제${generation}회 · 교재 원문 5문항`;$('applied-edition').textContent=`제${generation}회 · 새 응용 10문항`;
+  $('status').textContent=`제${generation}회: 단어 30문항과 문장 25문항(기존 10 + 교재 5 + 새 응용 10)을 만들었습니다. 정답은 숨겨져 있습니다.`;
 }
 $('generate').addEventListener('click',generate);
-$('toggle').addEventListener('click',()=>{setAnswers(!answersVisible);$('status').textContent=answersVisible?'현재 30문항의 한자 정답을 표시했습니다.':'정답을 숨겼습니다. 작성을 계속할 수 있습니다.';});
-$('clear-ink').addEventListener('click',()=>{exam.querySelectorAll('canvas').forEach(c=>c.clearInk());$('status').textContent='필기를 모두 지웠습니다. 현재 문제는 유지됩니다.';});
+$('toggle').addEventListener('click',()=>{setAnswers(!answersVisible);$('status').textContent=answersVisible?'단어 30문항의 정답과 문장 25문항의 모범답안을 표시했습니다.':'정답을 숨겼습니다. 작성을 계속할 수 있습니다.';});
+$('clear-ink').addEventListener('click',()=>{allCanvases().forEach(c=>c.clearInk());$('status').textContent='단어와 작문의 필기를 모두 지웠습니다. 현재 문제는 유지됩니다.';});
 $('print').addEventListener('click',()=>window.print());
 </script>
 </body>
